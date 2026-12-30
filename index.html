@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PinSlide is an independent Windows desktop slideshow for browsing images saved to a Pinterest board.">
+  <meta name="theme-color" content="#24121d">
+  <title>PinSlide — a quiet window into your boards</title>
+  <link rel="icon" type="image/png" href="assets/pinslide-icon.png">
+  <style>
+    :root{color-scheme:dark;--bg:#120e14;--panel:#211720;--pink:#ed9ab4;--text:#f7edf2;--muted:#c0aeb8;--line:#49313f}
+    *{box-sizing:border-box} body{margin:0;background:radial-gradient(ellipse at 75% 0%,#59243d 0,transparent 42%),linear-gradient(145deg,#120e14,#1b111a 58%,#120e14);color:var(--text);font:16px/1.65 "Segoe UI",system-ui,sans-serif;min-height:100vh}
+    a{color:#ffc0d3;text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:980px;margin:auto;padding:34px 24px 54px}.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0 42px}.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.04em}.brand img{width:48px;height:48px;border-radius:13px}.navlinks{display:flex;gap:22px;flex-wrap:wrap;font-size:14px}.hero{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:44px;padding:32px 0 56px}.eyebrow{color:var(--pink);text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:700}.hero h1{font-size:clamp(42px,7vw,72px);line-height:1.03;letter-spacing:-.045em;margin:12px 0 20px}.hero p{color:var(--muted);font-size:18px;max-width:620px}.hero-art{display:flex;justify-content:center}.hero-art img{width:min(100%,300px);border-radius:34px;box-shadow:0 24px 90px #0009}.pill{display:inline-block;margin-top:12px;padding:8px 13px;border:1px solid #87506a;border-radius:999px;color:#ffdce7;font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:10px 0 38px}.card{background:#ffffff08;border:1px solid var(--line);border-radius:18px;padding:20px}.card h2{font-size:17px;margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:14px}.notice{border-left:3px solid var(--pink);background:#ffffff08;padding:17px 20px;border-radius:0 14px 14px 0;color:var(--muted)}footer{border-top:1px solid var(--line);margin-top:42px;padding-top:22px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    @media(max-width:720px){.hero{grid-template-columns:1fr;gap:26px}.hero-art{justify-content:flex-start}.hero-art img{width:170px}.grid{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:15px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <div class="brand"><img src="assets/pinslide-icon.png" alt=""><span>P I N S L I D E</span></div>
+      <div class="navlinks"><a href="#about">About</a><a href="#features">Features</a><a href="privacy.html">Privacy policy</a></div>
+    </nav>
+    <section class="hero" id="about">
+      <div>
+        <div class="eyebrow">An independent desktop project</div>
+        <h1>A quiet window<br>into your boards.</h1>
+        <p>PinSlide is a small Windows desktop application that turns a Pinterest board you choose into a calm, automatically changing image slideshow.</p>
+        <span class="pill">Windows 10 / Windows 11 · Early version 0.1</span>
+      </div>
+      <div class="hero-art"><img src="assets/pinslide-icon.png" alt="PinSlide app icon: layered photo cards under a crescent moon"></div>
+    </section>
+    <section class="grid" id="features">
+      <article class="card"><h2>Your chosen board</h2><p>Connect through Pinterest OAuth and select one of the boards available to your account.</p></article>
+      <article class="card"><h2>A gentle slideshow</h2><p>Automatically advance through image Pins, adjust the interval, pause, or move backwards and forwards.</p></article>
+      <article class="card"><h2>Desktop-friendly</h2><p>Keep the compact window above other windows and optionally launch it when Windows starts.</p></article>
+    </section>
+    <div class="notice">PinSlide is an independent third-party project. It is not affiliated with, endorsed by, or sponsored by Pinterest, Inc. Pinterest and the Pinterest logo are trademarks of their respective owner. PinSlide uses Pinterest's official API and requires the user's own Pinterest developer app credentials.</div>
+    <footer><span>© 2026 PinSlide · Independent personal project</span><span><a href="privacy.html">Privacy policy</a></span></footer>
+  </main>
+</body>
+</html>
